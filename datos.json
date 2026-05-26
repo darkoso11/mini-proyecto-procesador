@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "Ana",
+        "edad": 30,
+        "ciudad": "Monterrey"
+    },
+    {
+        "nombre": "Luis",
+        "edad": 17,
+        "ciudad": "Guadalajara"
+    },
+    {
+        "nombre": "Carmen",
+        "edad": 65,
+        "ciudad": "Ciudad de Mexico"
+    }
+]
